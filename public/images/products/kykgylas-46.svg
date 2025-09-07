@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g45" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#6B21A8"/>
+    </linearGradient>
+    <filter id="f45" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g45)" rx="40"/>
+  <circle cx="345" cy="185" r="100" fill="#F472B6" opacity="0.12"/>
+  <g transform="translate(180,220)" filter="url(#f45)">
+    <ellipse cx="400" cy="360" rx="280" ry="60" fill="#1f1336" opacity="0.12"/>
+    <rect x="120" y="80" rx="32" ry="32" width="560" height="320" fill="#fff" />
+    <path d="M120 120 Q200 60 300 120 T480 120 T660 120 L680 200 L120 200 Z" fill="#6B21A8" opacity="0.95"/>
+<rect x="655" y="175" width="8" height="18" rx="4" ry="4" fill="#F472B6" transform="rotate(0 659 184)" />
+<rect x="183" y="198" width="8" height="18" rx="4" ry="4" fill="#fff" transform="rotate(17 187 207)" />
+<rect x="231" y="221" width="8" height="18" rx="4" ry="4" fill="#F472B6" transform="rotate(34 235 230)" />
+<rect x="279" y="164" width="8" height="18" rx="4" ry="4" fill="#60A5FA" transform="rotate(51 283 173)" />
+<rect x="327" y="187" width="8" height="18" rx="4" ry="4" fill="#fff" transform="rotate(8 331 196)" />
+<rect x="375" y="210" width="8" height="18" rx="4" ry="4" fill="#fff" transform="rotate(25 379 219)" />
+<rect x="423" y="153" width="8" height="18" rx="4" ry="4" fill="#fff" transform="rotate(42 427 162)" />
+<rect x="471" y="176" width="8" height="18" rx="4" ry="4" fill="#F472B6" transform="rotate(59 475 185)" />
+<rect x="519" y="199" width="8" height="18" rx="4" ry="4" fill="#F472B6" transform="rotate(16 523 208)" />
+<rect x="567" y="222" width="8" height="18" rx="4" ry="4" fill="#fff" transform="rotate(33 571 231)" />
+<text x="400" y="320" text-anchor="middle" font-family="Vazirmatn, Arial" font-size="40" fill="#1f1336">کیک گیلاس</text>
+</g>
+</svg>
